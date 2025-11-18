@@ -1,2 +1,0 @@
-Afficher un champ text
-Ajouter le meilleur style
